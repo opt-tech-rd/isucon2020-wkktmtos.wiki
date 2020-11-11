@@ -1,6 +1,9 @@
 # LGTMだったチューニングポイント：
 ### ・indexを貼ったらよくなった（理由は？）
 `→mysql -uisucon torb -e 'ALTER TABLE reservations ADD KEY event_id_and_sheet_id_user_id_idx (event_id, sheet_id, user_id)'`
+- 3つのidを合わせたものをプライマリーキーとして、ユニークな値で検索すると早くなる？
+
+***
 
 ### ・getEventsの実装を改善した
 select * from sheets, select * from reservationを↓のようなクエリに変更
@@ -23,3 +26,4 @@ select * from sheets, select * from reservationを↓のようなクエリに変
 その他
 ・getEventsの最適化でGoと死ぬかもしれない
 ・飯は簡単なものがいい
+***
