@@ -1,3 +1,3 @@
-- [0_当日までにやること](https://github.com/opt-tech-rd/isucon2020-wkktmtos/wiki/0_%E5%BD%93%E6%97%A5%E3%81%BE%E3%81%A7%E3%81%AB%E3%82%84%E3%82%8B%E3%81%93%E3%81%A8)
-- [1-A_サーバの状態確認とセットアップ](https://github.com/opt-tech-rd/isucon2020-wkktmtos/wiki/1-A_%E3%82%B5%E3%83%BC%E3%83%90%E7%8A%B6%E6%85%8B%E3%81%AE%E7%A2%BA%E8%AA%8D%EF%BC%86%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
+- [0_当日までにやること](https://github.com/opt-tech-rd/isucon2020-wkktmtos/wiki/%E5%BD%93%E6%97%A5%E3%81%BE%E3%81%A7%E3%81%AB%E3%82%84%E3%82%8B%E3%81%93%E3%81%A8)
+- [1-A_サーバの状態確認とセットアップ](https://github.com/opt-tech-rd/isucon2020-wkktmtos/wiki/%E3%82%B5%E3%83%BC%E3%83%90%E7%8A%B6%E6%85%8B%E3%81%AE%E7%A2%BA%E8%AA%8D%EF%BC%86%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
 - [1-B_デプロイ体勢を整えて起動テスト](https://github.com/opt-tech-rd/isucon2020-wkktmtos/wiki/%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4%E4%BD%93%E5%8B%A2%E3%82%92%E6%95%B4%E3%81%88%E3%81%A6%E8%B5%B7%E5%8B%95%E3%83%86%E3%82%B9%E3%83%88%E3%81%99%E3%82%8B)
