@@ -6,9 +6,7 @@
 select * from sheets, select * from reservationを↓のようなクエリに変更
 `SELECT　s.id,s.rank,s.num,s.price,r.id,r.event_id,r.sheet_id,r.user_id,r.reserved_at,r.canceled_at `
 `FROM sheets s`
-`LEFT JOIN (`
-　　`SELECT * FROM reservations r WHERE event_id=? AND canceled_at is null`
-`) r on s.id = r.sheet_id`
+`LEFT JOIN (SELECT * FROM reservations r WHERE event_id=? AND canceled_at is null) r on s.id = r.sheet_id`
 
 ### ・CSV出力が遅い時は、DBから直接CSV吐けば良さそう
 /admin/api/reports/events/:id/sales のCSV出力が遅いので、CSV出力をDBからCSVとして直接吐くように変更しようと思って時間不足
